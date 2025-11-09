@@ -1,0 +1,65 @@
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\Entity Framework.exe.config
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\Entity Framework.exe
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\Entity Framework.pdb
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\EntityFramework.dll
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\EntityFramework.xml
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.AssemblyReference.cache
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.MainForm.resources
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.Properties.Resources.resources
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.GenerateResource.cache
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.CoreCompileInputs.cache
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity F.C4AAD53A.Up2Date
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.exe
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.pdb
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.UpdateCategoryForm.resources
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.UpdateFoodForm.resources
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity Framework.exe.config
+C:\Users\trung\OneDrive\Documents\C#\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.RoleForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\Entity Framework.exe.config
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\Entity Framework.exe
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\Entity Framework.pdb
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\EntityFramework.dll
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\EntityFramework.SqlServer.dll
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\EntityFramework.xml
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\bin\Debug\EntityFramework.SqlServer.xml
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.AssemblyReference.cache
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.exe.config
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.MainForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.Properties.Resources.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.RoleForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.UpdateCategoryForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity_Framework.UpdateFoodForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.GenerateResource.cache
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.csproj.CoreCompileInputs.cache
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity F.C4AAD53A.Up2Date
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.exe
+C:\CTK47C\PhatTrienUngDungDesktop\ChuDe7\Entity Framework\obj\Debug\Entity Framework.pdb
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\Entity Framework.exe.config
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\Entity Framework.exe
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\Entity Framework.pdb
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\EntityFramework.dll
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\EntityFramework.SqlServer.dll
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\EntityFramework.xml
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\bin\Debug\EntityFramework.SqlServer.xml
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.csproj.AssemblyReference.cache
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.exe.config
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.Properties.Resources.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.RoleForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.UpdateCategoryForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.UpdateFoodForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.csproj.GenerateResource.cache
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.csproj.CoreCompileInputs.cache
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity F.C4AAD53A.Up2Date
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.exe
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity Framework.pdb
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.UpdateRoleForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.RoleAccountForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.AccountForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.UpdateAccountForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.FoodForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.InvoiceDetailForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.TableForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.CategoryHDForm.resources
+C:\CTK47C\PhatTrienUngDungDesktop\Lab7\Entity Framework\obj\Debug\Entity_Framework.InvoiceForm.resources

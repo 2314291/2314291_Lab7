@@ -1,0 +1,975 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|c:\\ctk47c\\phattrienungdungdesktop\\lab7\\entity framework\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|c:\\ctk47c\\phattrienungdungdesktop\\lab7\\entity framework\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatefoodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatefoodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatefoodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatefoodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatecategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatecategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatecategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatecategoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\tableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\tableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\tableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\tableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|c:\\ctk47c\\phattrienungdungdesktop\\lab7\\entity framework\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|c:\\ctk47c\\phattrienungdungdesktop\\lab7\\entity framework\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\categoryhdform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\categoryhdform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\foodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\categoryhdform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\categoryhdform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountroleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoiceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoiceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoiceform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoicedetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoicedetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoicedetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoicedetailform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\invoicedetailform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\invoicedetailform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatetableform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatetableform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\tableform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\tableform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\foodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\foodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updatefoodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updatefoodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\roleaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\roleaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\foodmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\foodmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountroleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountroleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateaccountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateaccountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\accountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\accountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleaccountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleaccountform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\roleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\roleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\updateroleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\updateroleform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\entity framework\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9ABFFD28-579C-4C3F-91E2-2A340EAF0093}|Entity Framework\\Entity Framework.csproj|solutionrelative:entity framework\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 61,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateRoleForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateRoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateRoleForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:29:26.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateTableForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateTableForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\UpdateTableForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:51:29.871Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateTableForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateTableForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateTableForm.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:51:31.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\MainForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:34:14.775Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\MainForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.cs",
+              "RelativeToolTip": "Entity Framework\\MainForm.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAAACsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T03:05:57.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateRoleForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateRoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\UpdateRoleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:23:36.626Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateFoodForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateFoodForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateFoodForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:18:00.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateFoodForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateFoodForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\UpdateFoodForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:13:46.148Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateCategoryForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateCategoryForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateCategoryForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateCategoryForm.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateCategoryForm.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAADIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:59:15.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateCategoryForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateCategoryForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateCategoryForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateCategoryForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\UpdateCategoryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:56:46.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateAccountForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateAccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateAccountForm.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAADIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:38:19.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateAccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateAccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\UpdateAccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:38:13.063Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TableForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\TableForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.cs",
+              "RelativeToolTip": "Entity Framework\\TableForm.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAH4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:46:39.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TableForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\TableForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\TableForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:46:38.044Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.cs",
+              "RelativeToolTip": "Entity Framework\\RoleForm.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAFsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:51:03.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoleForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\RoleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T08:17:55.121Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoleAccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleAccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\RoleAccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:01:41.907Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\packages.config",
+              "RelativeDocumentMoniker": "Entity Framework\\packages.config",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\packages.config",
+              "RelativeToolTip": "Entity Framework\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-05T04:00:01.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FoodForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\FoodForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.cs",
+              "RelativeToolTip": "Entity Framework\\FoodForm.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:17:49.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FoodForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\FoodForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\FoodForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:17:44.352Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryHDForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\CategoryHDForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\CategoryHDForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\CategoryHDForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\CategoryHDForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:28:26.44Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\MainForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\MainForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\MainForm.Designer.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAQwPwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T03:06:09.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoryHDForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\CategoryHDForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\CategoryHDForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\CategoryHDForm.cs",
+              "RelativeToolTip": "Entity Framework\\CategoryHDForm.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAuwLIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:32:52.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccountRoleForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountRoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.cs",
+              "RelativeToolTip": "Entity Framework\\AccountRoleForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:42:50.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AccountRoleForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountRoleForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\AccountRoleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:42:47.448Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.cs",
+              "RelativeToolTip": "Entity Framework\\AccountForm.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T09:21:36.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\AccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:01:27.671Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "InvoiceForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\InvoiceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:01:09.801Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InvoiceForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.cs",
+              "RelativeToolTip": "Entity Framework\\InvoiceForm.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAwPsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:05:05.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InvoiceForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\InvoiceForm.Designer.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAQwMEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:05:12.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "InvoiceDetailForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceDetailForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.cs",
+              "RelativeToolTip": "Entity Framework\\InvoiceDetailForm.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAlwFQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:05:29.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "InvoiceDetailForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceDetailForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\InvoiceDetailForm.Designer.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAlwJQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:06:04.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "InvoiceDetailForm.cs [Design]",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\InvoiceDetailForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\InvoiceDetailForm.cs [Design]",
+              "RelativeToolTip": "Entity Framework\\InvoiceDetailForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:01:20.605Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Program.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Program.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Program.cs",
+              "RelativeToolTip": "Entity Framework\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T08:56:13.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Table.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Table.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Table.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:13:01.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Invoice.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Invoice.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Invoice.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:51:36.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RestaurantContext.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\RestaurantContext.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\RestaurantContext.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\RestaurantContext.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\RestaurantContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:51:56.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateTableForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateTableForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateTableForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateTableForm.Designer.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAiwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:52:34.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TableForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\TableForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\TableForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\TableForm.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAiwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:50:10.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FoodForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\FoodForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\FoodForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\FoodForm.Designer.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAiwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:18:00.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UpdateFoodForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateFoodForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateFoodForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateFoodForm.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwO8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:19:40.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Category.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Category.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:44:11.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Food.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Food.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:48:48.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "InvoiceDetail.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\InvoiceDetail.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\InvoiceDetail.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\InvoiceDetail.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\InvoiceDetail.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:51:47.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Role.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Role.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:45:05.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RoleAccount.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\RoleAccount.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\RoleAccount.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\RoleAccount.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\RoleAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:52:08.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FoodModels.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\FoodModels.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\FoodModels.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\FoodModels.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\FoodModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:04:18.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\Models\\Account.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\Models\\Account.cs",
+              "RelativeToolTip": "Entity Framework\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:50:50.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AccountRoleForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountRoleForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountRoleForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\AccountRoleForm.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwC0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:43:02.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UpdateAccountForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateAccountForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateAccountForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateAccountForm.Designer.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAqwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:38:26.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AccountForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\AccountForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\AccountForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\AccountForm.Designer.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAuwK4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:28:45.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RoleAccountForm.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleAccountForm.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.cs",
+              "RelativeToolTip": "Entity Framework\\RoleAccountForm.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:02:11.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "RoleAccountForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleAccountForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleAccountForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\RoleAccountForm.Designer.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAFgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:15:14.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RoleForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\RoleForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\RoleForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\RoleForm.Designer.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAHAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T11:16:52.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UpdateRoleForm.Designer.cs",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.Designer.cs",
+              "RelativeDocumentMoniker": "Entity Framework\\UpdateRoleForm.Designer.cs",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\UpdateRoleForm.Designer.cs",
+              "RelativeToolTip": "Entity Framework\\UpdateRoleForm.Designer.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAawJ0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:55:10.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\App.config",
+              "RelativeDocumentMoniker": "Entity Framework\\App.config",
+              "ToolTip": "C:\\CTK47C\\PhatTrienUngDungDesktop\\Lab7\\Entity Framework\\App.config",
+              "RelativeToolTip": "Entity Framework\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-25T14:05:33.057Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1498,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
